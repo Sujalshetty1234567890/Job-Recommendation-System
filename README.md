@@ -1,1 +1,1 @@
-# Job-Recommendation-System
+# Smart Retail Inventory 
